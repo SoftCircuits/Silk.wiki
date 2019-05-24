@@ -7,7 +7,7 @@ Below is a sample Silk source file. It makes the following assumptions about the
 - It has registered an intrinsic function called `Print`, which prints all the arguments to the console window (no new line).
 - It has not disabled the internal functions.
 
-```
+```cs
 ///////////////////////////////////////////////////////////////
 // Silk - Sample script
 //
